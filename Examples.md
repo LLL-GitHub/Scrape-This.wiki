@@ -9,9 +9,9 @@
 
 ![](https://i.gyazo.com/edbe7b8dfbb4e3f7e8fc9cc0691fce06.png)
 
------------------------------------------------------------
+--- Navbar ---
 
-![](https://i.gyazo.com/a904b2b7fd6c7f1272d435e531fd8226.png)
+![](https://i.gyazo.com/35cd4f8e0ff8ed7529e258e7d6689cb0.gif)
 
 --- AP Toggles Div ---
 
