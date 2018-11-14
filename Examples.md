@@ -3,8 +3,6 @@
 
 ![](https://i.gyazo.com/1f92d97233767b4c8e856b1b90197faf.gif)
 
-![](https://i.gyazo.com/2cbdfc533abf3dd6b20e4ebe26645967.gif)
-
 --- Navbar ---
 
 ![](https://i.gyazo.com/edbe7b8dfbb4e3f7e8fc9cc0691fce06.png)
@@ -19,7 +17,7 @@
 
 --- Hit Info ---
 
-![](https://i.gyazo.com/312a936ca2a50c7f57688d411854b8c3.png)
+![](https://i.gyazo.com/b3d0562b026067be02c4cf8309dca928.png)
 
 --- AP modal ---
 
@@ -29,6 +27,3 @@
 
 ![](https://i.gyazo.com/6d953e7556c413fcd3d079765231f46c.png)
 
----Added OW quick copy section and Take Test section ---
-
-![](https://i.gyazo.com/b3d0562b026067be02c4cf8309dca928.png)
