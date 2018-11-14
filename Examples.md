@@ -5,7 +5,7 @@
 
 --- Navbar ---
 
-![](https://i.gyazo.com/edbe7b8dfbb4e3f7e8fc9cc0691fce06.png)
+![](https://gyazo.com/b9a67e4dc5c3b1285546c01244b8232e)
 
 --- Navbar Automation ---
 
