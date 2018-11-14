@@ -3,6 +3,9 @@
 ![](https://i.gyazo.com/196cf6fa63855cfce0857272e0d9a393.png)
 
 --- Automation ---
+
+![](https://i.gyazo.com/1f92d97233767b4c8e856b1b90197faf.gif)
+
 ![](https://i.gyazo.com/2cbdfc533abf3dd6b20e4ebe26645967.gif)
 
 -----------------------------------------------------------
