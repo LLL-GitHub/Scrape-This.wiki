@@ -16,4 +16,4 @@
 
 ![](https://i.gyazo.com/6d953e7556c413fcd3d079765231f46c.png)
 Added OW quick copy section and Take Test section.
-![](https://gyazo.com/b3d0562b026067be02c4cf8309dca928)
+![](https://i.gyazo.com/b3d0562b026067be02c4cf8309dca928.png)
