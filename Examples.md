@@ -29,5 +29,5 @@
 
 --- Multi-language dropdown, Alert-Volume slider ---
 
-![](https://i.gyazo.com/6d953e7556c413fcd3d079765231f46c.png)
+![](https://i.gyazo.com/18f6cd45b535ba27eb89230a0d2aca75.gif)
 
